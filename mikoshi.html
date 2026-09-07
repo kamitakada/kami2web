@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-8QM0HD0X0D"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-8QM0HD0X0D');
+  </script>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="上高田二丁目町会 2026年度（令和8年）お神輿渡御の巡行地図です。子ども神輿・山車、大人神輿（宵宮巡行）の巡行ルート、休憩所、通過予定をご覧いただけます。両面まとめPDFもダウンロード可能です。">
+  <meta name="keywords" content="上高田二丁目町会, お神輿, 巡行地図, 渡御ルート, 子ども神輿, 大人神輿, 宵宮巡行, 二丁目祭り, 氷川神社">
+  <title>お神輿渡御 巡行ルート案内 | 上高田二丁目町会</title>
+  <link rel="canonical" href="https://kmtkd2.netlify.app/mikoshi.html">
+
+  <!-- OGP (Open Graph Protocol) -->
+  <meta property="og:title" content="お神輿渡御 巡行ルート案内 | 上高田二丁目町会">
+  <meta property="og:description" content="2026年度 上高田二丁目町会 お神輿渡御の巡行ルート案内。子ども神輿・山車および大人神輿の巡行地図をスマートフォンから簡単にご確認いただけます。">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://kmtkd2.netlify.app/mikoshi.html">
+  <meta property="og:site_name" content="上高田二丁目町会">
+  <meta property="og:image" content="https://kmtkd2.netlify.app/2026child.jpg">
+  
+  <!-- Noto Sans JP from Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="./logo.png">
+
+  <!-- Core Stylesheet -->
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+  <!-- ==========================================================================
+     Header (Sticky Navigation with Accessibility Toggle)
+     ========================================================================== -->
+  <header class="site-header" id="header" role="banner">
+    <div class="container header-container">
+      <a href="./" class="logo-link" aria-label="上高田二丁目町会 ホームへ">
+        <img src="./logo.png" alt="上高田二丁目町会 ロゴ" class="logo-icon" width="512" height="512">
+        <div class="logo-text">
+          <span class="logo-title">上高田二丁目町会</span>
+          <span class="logo-sub">中野区上高田二丁目</span>
+        </div>
+      </a>
+      
+      <button class="mobile-nav-toggle" aria-expanded="false" aria-controls="primary-nav" aria-label="メニューを開閉する">
+        &#9776;
+      </button>
+
+      <nav class="nav-menu" id="primary-nav" role="navigation" aria-label="メインナビゲーション">
+        <a href="./" class="nav-link">ホーム</a>
+        <a href="./#about" class="nav-link">町会について</a>
+        <a href="./#calendar" class="nav-link">年間行事</a>
+        <a href="./#safety" class="nav-link">防災・安全</a>
+        <a href="./#join" class="nav-link">加入案内・問合せ</a>
+        
+        <!-- Text Size Toggle for Accessibility -->
+        <div class="accessibility-control">
+          <button id="size-toggle-btn" class="btn-size-toggle" aria-label="文字の大きさを切り替える">
+            <span class="size-icon" aria-hidden="true">A<sup>+</sup></span>
+            <span class="size-label">文字サイズ: 標準</span>
+          </button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ==========================================================================
+     Main Content
+     ========================================================================== -->
+  <main id="main-content" class="mikoshi-section" role="main">
+    <div class="container">
+
+      <!-- Breadcrumb -->
+      <nav class="breadcrumb-nav" aria-label="パンくずリスト">
+        <ol class="breadcrumb-list">
+          <li><a href="./">ホーム</a></li>
+          <li class="breadcrumb-separator" aria-hidden="true">&rsaquo;</li>
+          <li aria-current="page">お神輿渡御 巡行ルート案内</li>
+        </ol>
+      </nav>
+
+      <!-- Page Header -->
+      <div class="mikoshi-header-box">
+        <div class="mikoshi-tag">
+          <span aria-hidden="true">🏮</span>
+          <span>令和8年度（2026年）例大祭</span>
+        </div>
+        <h1 class="mikoshi-page-title">お神輿渡御 巡行ルート案内</h1>
+      </div>
+
+      <!-- Tab Switcher -->
+      <div class="mikoshi-tabs-wrap">
+        <div class="mikoshi-tabs" role="tablist" aria-label="神輿の種類を選択">
+          <button 
+            type="button" 
+            role="tab" 
+            class="mikoshi-tab-btn active" 
+            id="tab-child" 
+            aria-selected="true" 
+            aria-controls="panel-child" 
+            tabindex="0"
+          >
+            <span aria-hidden="true">👦</span>
+            <span>子ども神輿・山車</span>
+          </button>
+          <button 
+            type="button" 
+            role="tab" 
+            class="mikoshi-tab-btn" 
+            id="tab-adult" 
+            aria-selected="false" 
+            aria-controls="panel-adult" 
+            tabindex="-1"
+          >
+            <span aria-hidden="true">🏮</span>
+            <span>大人神輿（宵宮巡行）</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Tab Panels -->
+
+      <!-- 1. Child Mikoshi Panel -->
+      <div 
+        id="panel-child" 
+        class="mikoshi-panel active" 
+        role="tabpanel" 
+        aria-labelledby="tab-child"
+      >
+        <div class="mikoshi-map-card">
+          <div class="mikoshi-card-header">
+            <h2 class="mikoshi-card-heading">
+              <span aria-hidden="true">👦</span>
+              <span>子ども神輿・山車 巡行案内図</span>
+            </h2>
+            <div class="zoom-hint-badge">
+              <span aria-hidden="true">🔍</span>
+              <span>タップして拡大表示</span>
+            </div>
+          </div>
+
+          <!-- Clickable Image Trigger -->
+          <div 
+            class="mikoshi-img-container js-zoom-trigger" 
+            role="button" 
+            tabindex="0" 
+            aria-label="子ども神輿・山車 巡行地図を拡大表示する"
+            data-zoom-src="./2026child.jpg"
+            data-caption="子ども神輿・山車 巡行案内図（タップまたはEscキーで閉じます）"
+          >
+            <img 
+              src="./2026child.jpg" 
+              alt="令和8年度 子ども神輿・山車 巡行地図" 
+              class="mikoshi-map-img" 
+              width="960" 
+              height="720"
+              loading="eager"
+            >
+            <div class="mikoshi-img-overlay" aria-hidden="true">
+              <span>🔍 タップで拡大</span>
+            </div>
+          </div>
+
+          <!-- Action Buttons -->
+          <div class="mikoshi-actions-bar">
+            <a 
+              href="./2026年度御輿渡御巡行地図.pdf" 
+              target="_blank" 
+              rel="noopener noreferrer" 
+              class="mikoshi-pdf-btn"
+              aria-label="巡行地図PDF（子ども・大人両面まとめ）を別ウィンドウで開く"
+            >
+              <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg>
+              <span>両面まとめPDFを開く (印刷・保存用)</span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- 2. Adult Mikoshi Panel -->
+      <div 
+        id="panel-adult" 
+        class="mikoshi-panel" 
+        role="tabpanel" 
+        aria-labelledby="tab-adult" 
+        hidden
+      >
+        <div class="mikoshi-map-card">
+          <div class="mikoshi-card-header">
+            <h2 class="mikoshi-card-heading">
+              <span aria-hidden="true">🏮</span>
+              <span>大人神輿 巡行案内図（宵宮巡行）</span>
+            </h2>
+            <div class="zoom-hint-badge">
+              <span aria-hidden="true">🔍</span>
+              <span>タップして拡大表示</span>
+            </div>
+          </div>
+
+          <!-- Clickable Image Trigger -->
+          <div 
+            class="mikoshi-img-container js-zoom-trigger" 
+            role="button" 
+            tabindex="0" 
+            aria-label="大人神輿 巡行地図を拡大表示する"
+            data-zoom-src="./2026adult.jpg"
+            data-caption="大人神輿 巡行案内図（タップまたはEscキーで閉じます）"
+          >
+            <img 
+              src="./2026adult.jpg" 
+              alt="令和8年度 大人神輿 巡行地図" 
+              class="mikoshi-map-img" 
+              width="960" 
+              height="720"
+              loading="lazy"
+            >
+            <div class="mikoshi-img-overlay" aria-hidden="true">
+              <span>🔍 タップで拡大</span>
+            </div>
+          </div>
+
+          <!-- Action Buttons -->
+          <div class="mikoshi-actions-bar">
+            <a 
+              href="./2026年度御輿渡御巡行地図.pdf" 
+              target="_blank" 
+              rel="noopener noreferrer" 
+              class="mikoshi-pdf-btn"
+              aria-label="巡行地図PDF（子ども・大人両面まとめ）を別ウィンドウで開く"
+            >
+              <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg>
+              <span>両面まとめPDFを開く (印刷・保存用)</span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+
+    </div>
+  </main>
+
+  <!-- ==========================================================================
+     Lightbox Zoom Modal
+     ========================================================================== -->
+  <div 
+    id="lightbox-overlay" 
+    class="lightbox-overlay" 
+    role="dialog" 
+    aria-modal="true" 
+    aria-hidden="true" 
+    aria-label="画像拡大ビュー"
+  >
+    <div class="lightbox-dialog">
+      <div class="lightbox-toolbar">
+        <button id="lightbox-close-btn" class="lightbox-close-btn" aria-label="閉じる">&times;</button>
+      </div>
+      <img id="lightbox-img" class="lightbox-img" src="" alt="">
+      <p id="lightbox-caption" class="lightbox-caption-text"></p>
+    </div>
+  </div>
+
+  <!-- ==========================================================================
+     Footer
+     ========================================================================== -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container footer-container">
+      <div class="footer-grid">
+        <div class="footer-info">
+          <div class="footer-logo">
+            <img src="./logo.png" alt="上高田二丁目町会 ロゴ" class="footer-logo-icon" width="512" height="512" loading="lazy">
+            <span class="footer-logo-text">上高田二丁目町会</span>
+          </div>
+          <p class="footer-motto">
+            町会モットー：「出会い、ふれあい、助けあい」
+          </p>
+          <p style="font-size: 0.8rem; color: rgba(255, 255, 255, 0.6); line-height: 1.5; margin-bottom: 0;">
+            対象地域：東京都中野区上高田二丁目（1・3・40番地を除く全域）<br>
+            ※地域の皆様が住みよく、安全な街になるよう日々活動しています。
+          </p>
+          <div class="footer-social-links">
+            <a href="https://lin.ee/y1ItEvx" target="_blank" rel="noopener" class="social-icon line" aria-label="LINE公式アカウント">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M24 10.304c0-5.369-5.383-9.738-12-9.738-6.616 0-12 4.369-12 9.738 0 4.814 4.269 8.846 10.036 9.564.39.085.922.258 1.057.592.155.382.102 1.002.049 1.39l-.271 1.637c-.084.507-.412 1.984 1.77 1.081 2.182-.903 11.758-6.929 16.031-11.859 3.528-3.957 5.378-8.232 5.378-12.407zM6.23 14.372h-1.37a.384.384 0 0 1-.384-.384V8.513c0-.211.172-.383.384-.383h.907c.212 0 .383.172.383.383v4.612h2.247c.212 0 .383.172.383.384v.479a.384.384 0 0 1-.383.384zm3.908 0h-.906a.384.384 0 0 1-.384-.384V8.513c0-.211.172-.383.384-.383h.906c.212 0 .383.172.383.383v5.475a.384.384 0 0 1-.383.384zm6.757 0h-1.07l-2.616-3.87v3.486c0 .212-.172.384-.383.384h-.907a.384.384 0 0 1-.384-.384V8.513c0-.211.172-.383.384-.383h1.07l2.616 3.87V8.513c0-.211.171-.383.383-.383h.907c.211 0 .383.172.383.383v5.475a.384.384 0 0 1-.383.384zm3.435-2.738h-1.46v1.354h2.247c.212 0 .383.172.383.383v.48a.384.384 0 0 1-.383.384h-3.537a.384.384 0 0 1-.384-.384V8.513c0-.211.172-.383.384-.383h3.537c.212 0 .383.172.383.383v.48a.384.384 0 0 1-.383.384h-2.247v1.312h1.46c.212 0 .383.172.383.383v.48a.384.384 0 0 1-.383.384z"/></svg>
+            </a>
+            <a href="https://www.instagram.com/kamitakada2/" target="_blank" rel="noopener" class="social-icon instagram" aria-label="Instagram">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.051.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+            </a>
+            <a href="https://www.facebook.com/profile.php?id=61577643070429" target="_blank" rel="noopener" class="social-icon facebook" aria-label="Facebook">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+            </a>
+            <a href="https://x.com/kamitakada2" target="_blank" rel="noopener" class="social-icon x-twitter" aria-label="X (旧Twitter)">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+            </a>
+          </div>
+        </div>
+        
+        <div class="footer-links-col">
+          <h4>リンク</h4>
+          <ul class="footer-links">
+            <li><a href="./" class="footer-link">ホーム</a></li>
+            <li><a href="./#about" class="footer-link">町会について（概要・歴史）</a></li>
+            <li><a href="./#calendar" class="footer-link">年間行事スケジュール</a></li>
+            <li><a href="./mikoshi.html" class="footer-link" style="color: var(--color-accent-light); font-weight: 700;">お神輿渡御 巡行ルート案内</a></li>
+            <li><a href="./#safety" class="footer-link">防災・安全の取り組み</a></li>
+            <li><a href="./#join" class="footer-link">加入案内・お問い合わせ</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-contact-col">
+          <h4>事務局窓口</h4>
+          <div class="footer-contact-info">
+            <div class="footer-contact-item">
+              <span class="footer-contact-icon" aria-hidden="true">📧</span>
+              <div>
+                <span style="font-size: 0.75rem; display: block; color: rgba(255,255,255,0.6);">メールアドレス</span>
+                <a href="mailto:kmtkd2@gmail.com" class="footer-email">kmtkd2@gmail.com</a>
+              </div>
+            </div>
+            <div class="footer-contact-item">
+              <span class="footer-contact-icon" aria-hidden="true">📢</span>
+              <p style="margin-bottom: 0; font-size: 0.8rem; line-height: 1.5; color: rgba(255,255,255,0.7);">
+                お神輿巡行への担ぎ手・引き手としての参加や、子ども神輿の集合時間等のご質問など、お気軽に町会役員またはメールにてお問い合わせください。
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <div class="footer-bottom">
+        <p class="copyright">
+          &copy; 2026 上高田二丁目町会. All Rights Reserved.
+        </p>
+        <p class="footer-extra">
+          中野区上高田二丁目町会 自治会公式Webポータル
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Page Scripts -->
+  <script src="./mikoshi.js" type="module"></script>
+</body>
+</html>
