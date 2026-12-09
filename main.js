@@ -304,9 +304,6 @@ function initEventCalendar() {
         <div class="event-card-body">
           <div class="event-date-badge">
             <span>${event.dateText}</span>
-            <span class="badge ${getCategoryBadgeClass(event.category)}" style="margin-left: 8px;">
-              ${event.categoryLabel}
-            </span>
           </div>
           <h3 class="event-title">${event.title}</h3>
           <p class="event-excerpt">${event.desc}</p>
@@ -320,16 +317,6 @@ function initEventCalendar() {
 
       grid.appendChild(card);
     });
-  }
-
-  function getCategoryBadgeClass(cat) {
-    switch(cat) {
-      case "meeting": return "badge-primary";
-      case "sports": return "badge-accent";
-      case "festival": return "badge-secondary";
-      case "safety": return "badge-primary";
-      default: return "badge-primary";
-    }
   }
 }
 
