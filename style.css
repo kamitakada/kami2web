@@ -1914,56 +1914,6 @@ textarea.form-input {
 }
 
 /* Join Social Card */
-.join-social-card {
-  background-color: var(--color-bg-light);
-  border: 1px solid var(--color-border);
-  border-radius: var(--radius-lg);
-  padding: 24px;
-  margin-top: 20px;
-  box-shadow: var(--shadow-sm);
-  transition: transform 0.3s ease, box-shadow 0.3s ease;
-}
-
-.join-social-card:hover {
-  transform: translateY(-2px);
-  box-shadow: var(--shadow-md);
-}
-
-.join-social-card h4 {
-  font-size: 1.1rem;
-  color: var(--color-primary);
-  margin-top: 0;
-  margin-bottom: 12px;
-  display: flex;
-  align-items: center;
-  gap: 8px;
-}
-
-.join-social-card p {
-  font-size: 0.9rem;
-  line-height: 1.6;
-  color: var(--color-text-muted);
-  margin-top: 0;
-  margin-bottom: 16px;
-}
-
-.btn-litlink {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  width: 100%;
-  padding: 10px 16px;
-  font-size: 0.9rem;
-  font-weight: 500;
-  border-color: var(--color-primary);
-  color: var(--color-primary);
-}
-
-.btn-litlink:hover {
-  background-color: var(--color-primary);
-  color: #ffffff;
-}
-
 /* ==========================================================================
    Mikoshi Map Dedicated Page & Lightbox Styles
    ========================================================================== */
