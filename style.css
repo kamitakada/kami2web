@@ -518,12 +518,6 @@ section {
 }
 
 /* Direct placement for the split banners inside hero-layout */
-.event-banner-card {
-  grid-column: 1;
-  grid-row: 2;
-  margin-top: 40px;
-}
-
 .sns-banner-card {
   grid-column: 2;
   grid-row: 2;
@@ -665,29 +659,6 @@ section {
   align-items: center;
   gap: 12px;
   flex-wrap: wrap;
-}
-
-.notice-btn {
-  text-decoration: none;
-  background: var(--color-accent);
-  color: var(--color-primary-dark);
-  padding: 10px 20px;
-  border-radius: var(--radius-md);
-  font-weight: 700;
-  font-size: 0.9rem;
-  display: flex;
-  align-items: center;
-  gap: 6px;
-  box-shadow: 0 4px 12px rgba(220, 168, 33, 0.3);
-  transition: transform var(--transition-fast), opacity var(--transition-fast), background-color var(--transition-fast), border-color var(--transition-fast), color var(--transition-fast), box-shadow var(--transition-fast);
-  flex-shrink: 0;
-}
-
-.notice-btn:hover {
-  background: var(--color-accent-light);
-  color: var(--color-primary-dark);
-  transform: translateY(-2px);
-  box-shadow: 0 6px 16px rgba(220, 168, 33, 0.4);
 }
 
 @keyframes pulse {
@@ -1627,10 +1598,6 @@ textarea.form-input {
     padding: 24px;
   }
   
-  .notice-btn {
-    width: 100%;
-    justify-content: center;
-  }
   
   .form-group-row {
     grid-template-columns: 1fr;

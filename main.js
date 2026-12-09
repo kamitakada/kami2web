@@ -126,7 +126,6 @@ document.addEventListener("DOMContentLoaded", () => {
   initHeaderScroll();
   initMobileMenu();
   initAccessibilityMode();
-  initNextEventAnnounce();
   initEventCalendar();
   initScrollAnimations();
 });
@@ -231,59 +230,6 @@ function initAccessibilityMode() {
 // ==========================================================================
 // 5. Signature Feature: Next Event Auto-Calculator
 // ==========================================================================
-function initNextEventAnnounce() {
-  const nextEventCard = document.getElementById("next-event-card");
-  if (!nextEventCard) return;
-
-  // Get current date
-  const now = new Date();
-  const currentMonth = now.getMonth() + 1; // 1-12
-  const currentDay = now.getDate();        // 1-31
-
-  let nextEvent = null;
-
-  // Find the first event scheduled on or after today (ignoring year)
-  // Sort events chronologically starting from January
-  const sortedEvents = [...EVENTS_DATA].sort((a, b) => {
-    if (a.month !== b.month) return a.month - b.month;
-    return a.day - b.day;
-  });
-
-  // Loop through events to find the next one
-  for (const event of sortedEvents) {
-    if (event.month > currentMonth || (event.month === currentMonth && event.day >= currentDay)) {
-      nextEvent = event;
-      break;
-    }
-  }
-
-  // If no event found (we are past Dec 22 in current year), take the first event of next year (May 11)
-  if (!nextEvent) {
-    nextEvent = sortedEvents[0];
-  }
-
-  // Render the Billboard
-  const nextEventHtml = `
-    <div class="notice-info">
-      <div class="notice-text-content">
-        <div class="notice-label">次の行事案内</div>
-        <div class="notice-title">${nextEvent.title}</div>
-        <div class="notice-date-loc">
-          <span>日程: <strong>${nextEvent.dateText}</strong></span>
-          <span>場所: <strong>${nextEvent.location}</strong></span>
-        </div>
-      </div>
-    </div>
-    <a class="notice-btn" href="#calendar">
-      年間行事を見る <span class="arrow">&rarr;</span>
-    </a>
-  `;
-
-  nextEventCard.innerHTML = nextEventHtml;
-}
-
-
-
 // ==========================================================================
 // 7. Event Calendar Filters & Cards Rendering
 // ==========================================================================
