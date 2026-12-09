@@ -537,35 +537,9 @@ section {
   line-height: 1.6;
 }
 
-/* Floating shape decorations */
-.hero-shape {
-  position: absolute;
-  z-index: 1;
-}
 
-.shape-1 {
-  width: 280px;
-  height: 280px;
-  background-color: rgba(242, 183, 5, 0.15);
-  top: -40px;
-  right: -40px;
-  border-radius: 40% 60% 70% 30% / 40% 50% 60% 50%;
-  animation: blob-morph 8s ease-in-out infinite alternate;
-}
 
-.shape-2 {
-  width: 180px;
-  height: 180px;
-  background-color: rgba(232, 140, 95, 0.12);
-  bottom: -30px;
-  left: -20px;
-  border-radius: 60% 40% 30% 70% / 60% 30% 70% 40%;
-  animation: blob-morph 10s ease-in-out infinite alternate-reverse;
-}
 
-@keyframes blob-morph {
-  0% { border-radius: 40% 60% 70% 30% / 40% 50% 60% 50%; }
-  100% { border-radius: 60% 40% 30% 70% / 60% 30% 70% 40%; transform: translate(10px, 15px) rotate(5deg); }
 }
 
 /* Direct placement for the split banners inside hero-layout */
@@ -579,7 +553,7 @@ section {
   grid-column: 2;
   grid-row: 2;
   margin-top: 40px;
-  background: linear-gradient(135deg, var(--color-primary-dark) 0%, #1c3d52 100%);
+  background-color: var(--color-primary-dark);
 }
 
 .hero-layout .notice-board {
@@ -623,7 +597,7 @@ section {
 }
 
 .banner-sns-btn.instagram {
-  background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
+  background-color: #E1306C;
 }
 
 .banner-sns-btn.facebook {
@@ -643,7 +617,7 @@ section {
 /* Interactive Announcement Board (Next Event) */
 .notice-board {
   margin-top: 40px;
-  background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-primary-dark) 100%);
+  background-color: var(--color-primary);
   color: #ffffff;
   border-radius: var(--hand-drawn-2);
   padding: 24px 32px;
@@ -657,17 +631,6 @@ section {
   overflow: hidden;
 }
 
-.notice-board::before {
-  content: "";
-  position: absolute;
-  top: 0;
-  right: 0;
-  width: 150px;
-  height: 100%;
-  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.05));
-  transform: skewX(-30deg) translateX(50px);
-  pointer-events: none;
-}
 
 .notice-info {
   display: flex;
@@ -1182,7 +1145,7 @@ section {
 }
 
 .safety-illustration {
-  background: linear-gradient(135deg, rgba(232, 140, 95, 0.05) 0%, rgba(85, 130, 87, 0.05) 100%);
+  background-color: rgba(85, 130, 87, 0.05);
   border: 2px dashed var(--color-primary-light);
   border-radius: var(--hand-drawn-2);
   padding: 32px;
@@ -1285,7 +1248,7 @@ section {
 }
 
 .join-price-card {
-  background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-primary-dark) 100%);
+  background-color: var(--color-primary);
   color: #ffffff;
   border-radius: var(--radius-lg);
   padding: 32px;
@@ -1696,7 +1659,7 @@ textarea.form-input {
 
 .modal-header-visual {
   height: 12px;
-  background: linear-gradient(90deg, var(--color-primary), var(--color-accent));
+  background-color: var(--color-primary);
 }
 
 .modal-body {
@@ -2455,7 +2418,7 @@ textarea.form-input {
 
 /* Home Page Promo Banner Card for Mikoshi */
 .mikoshi-promo-banner {
-  background: linear-gradient(135deg, #1b4965 0%, #2b6182 100%);
+  background-color: #1b4965;
   color: #ffffff;
   border-radius: var(--radius-lg);
   padding: 24px 32px;

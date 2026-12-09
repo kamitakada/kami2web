@@ -264,24 +264,14 @@ function initNextEventAnnounce() {
   }
 
   // Render the Billboard
-  const categoryIconMap = {
-    meeting: "🔰",
-    sports: "👟",
-    festival: "🏮",
-    safety: "🚨"
-  };
-
   const nextEventHtml = `
     <div class="notice-info">
-      <div class="notice-icon-wrap" aria-hidden="true">
-        ${categoryIconMap[nextEvent.category] || "📅"}
-      </div>
       <div class="notice-text-content">
         <div class="notice-label">次の行事案内</div>
         <div class="notice-title">${nextEvent.title}</div>
         <div class="notice-date-loc">
-          <span>📅 日程: <strong>${nextEvent.dateText}</strong></span>
-          <span>📍 場所: <strong>${nextEvent.location}</strong></span>
+          <span>日程: <strong>${nextEvent.dateText}</strong></span>
+          <span>場所: <strong>${nextEvent.location}</strong></span>
         </div>
       </div>
     </div>
@@ -306,9 +296,9 @@ function initEventCalendar() {
   // Render filters
   const filters = [
     { label: "全行事", filter: "all" },
-    { label: "🌸 春・夏行事 (5月〜9月)", filter: "spring-summer" },
-    { label: "🍁 秋・冬行事 (10月〜3月)", filter: "autumn-winter" },
-    { label: "🚨 防災・防犯・安全", filter: "safety" }
+    { label: "春・夏行事 (5月〜9月)", filter: "spring-summer" },
+    { label: "秋・冬行事 (10月〜3月)", filter: "autumn-winter" },
+    { label: "防災・防犯・安全", filter: "safety" }
   ];
 
   let filterHtml = "";
@@ -371,7 +361,6 @@ function initEventCalendar() {
       card.innerHTML = `
         <div class="event-card-body">
           <div class="event-date-badge">
-            <span class="event-date-icon">📅</span>
             <span>${event.dateText}</span>
             <span class="badge ${getCategoryBadgeClass(event.category)}" style="margin-left: 8px;">
               ${event.categoryLabel}
@@ -381,7 +370,6 @@ function initEventCalendar() {
           <p class="event-excerpt">${event.desc}</p>
           <div class="event-footer">
             <div class="event-loc">
-              <span class="loc-icon">📍</span>
               <span>${event.location}</span>
             </div>
             <div class="event-more-link">
@@ -436,13 +424,6 @@ window.openEventModal = function(eventId) {
     document.body.appendChild(modalOverlay);
   }
 
-  const categoryIconMap = {
-    meeting: "🔰",
-    sports: "👟",
-    festival: "🏮",
-    safety: "🚨"
-  };
-
   modalOverlay.innerHTML = `
     <div class="modal-container" role="dialog" aria-modal="true" aria-labelledby="modal-title">
       <div class="modal-header-visual"></div>
@@ -455,17 +436,14 @@ window.openEventModal = function(eventId) {
         
         <div class="modal-info-list">
           <div class="modal-info-item">
-            <span class="modal-info-icon" aria-hidden="true">📅</span>
             <span class="modal-info-label">日程</span>
             <span class="modal-info-value"><strong>${event.dateText}</strong></span>
           </div>
           <div class="modal-info-item">
-            <span class="modal-info-icon" aria-hidden="true">📍</span>
             <span class="modal-info-label">場所</span>
             <span class="modal-info-value"><strong>${event.location}</strong></span>
           </div>
           <div class="modal-info-item">
-            <span class="modal-info-icon" aria-hidden="true">${categoryIconMap[event.category] || "📝"}</span>
             <span class="modal-info-label">カテゴリ</span>
             <span class="modal-info-value">${event.categoryLabel}</span>
           </div>
@@ -624,7 +602,6 @@ function showToast(message) {
   }
 
   toast.innerHTML = `
-    <span class="toast-icon">✨</span>
     <span class="toast-text">${message}</span>
   `;
 
