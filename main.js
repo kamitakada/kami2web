@@ -274,9 +274,9 @@ function initNextEventAnnounce() {
         </div>
       </div>
     </div>
-    <button class="notice-btn" onclick="openEventModal('${nextEvent.id}')">
-      詳細を見る <span class="arrow">&rarr;</span>
-    </button>
+    <a class="notice-btn" href="#calendar">
+      年間行事を見る <span class="arrow">&rarr;</span>
+    </a>
   `;
 
   nextEventCard.innerHTML = nextEventHtml;
@@ -299,9 +299,6 @@ function initEventCalendar() {
     EVENTS_DATA.forEach(event => {
       const card = document.createElement("div");
       card.className = `event-card cat-${event.category}`;
-      card.setAttribute("tabindex", "0");
-      card.setAttribute("role", "button");
-      card.setAttribute("aria-label", `${event.title} - ${event.dateText}`);
 
       card.innerHTML = `
         <div class="event-card-body">
@@ -317,22 +314,9 @@ function initEventCalendar() {
             <div class="event-loc">
               <span>${event.location}</span>
             </div>
-            <div class="event-more-link">
-              <span>詳しく見る</span>
-              <span>&rarr;</span>
-            </div>
           </div>
         </div>
       `;
-
-      const selectEvent = () => openEventModal(event.id);
-      card.addEventListener("click", selectEvent);
-      card.addEventListener("keydown", (e) => {
-        if (e.key === "Enter" || e.key === " ") {
-          e.preventDefault();
-          selectEvent();
-        }
-      });
 
       grid.appendChild(card);
     });
@@ -348,119 +332,6 @@ function initEventCalendar() {
     }
   }
 }
-
-// ==========================================================================
-// 8. Event Detail Modal & Overlay Control
-// ==========================================================================
-let previouslyFocusedElement = null;
-
-window.openEventModal = function(eventId) {
-  const event = EVENTS_DATA.find(e => e.id === eventId);
-  if (!event) return;
-
-  previouslyFocusedElement = document.activeElement;
-
-  // Create modal markup
-  let modalOverlay = document.getElementById("event-modal-overlay");
-  if (!modalOverlay) {
-    modalOverlay = document.createElement("div");
-    modalOverlay.id = "event-modal-overlay";
-    modalOverlay.className = "modal-overlay";
-    document.body.appendChild(modalOverlay);
-  }
-
-  modalOverlay.innerHTML = `
-    <div class="modal-container" role="dialog" aria-modal="true" aria-labelledby="modal-title">
-      <div class="modal-header-visual"></div>
-      <button class="modal-close-btn" id="modal-close-btn" aria-label="閉じる">&times;</button>
-      <div class="modal-body">
-        <div class="modal-category-badge">
-          <span class="badge badge-accent">${event.categoryLabel}</span>
-        </div>
-        <h2 class="modal-title" id="modal-title">${event.title}</h2>
-        
-        <div class="modal-info-list">
-          <div class="modal-info-item">
-            <span class="modal-info-label">日程</span>
-            <span class="modal-info-value"><strong>${event.dateText}</strong></span>
-          </div>
-          <div class="modal-info-item">
-            <span class="modal-info-label">場所</span>
-            <span class="modal-info-value"><strong>${event.location}</strong></span>
-          </div>
-          <div class="modal-info-item">
-            <span class="modal-info-label">カテゴリ</span>
-            <span class="modal-info-value">${event.categoryLabel}</span>
-          </div>
-        </div>
-
-        <div class="modal-description">
-          <p>${event.desc}</p>
-          <p style="font-size: 0.9rem; color: var(--color-text-muted); padding-top: 12px; border-top: 1px dashed var(--color-border); margin-top: 20px;">
-            ※詳しい実施計画や集合時間は、近くなりましたら町内掲示板、各種SNS、および当サイト新着情報にてお知らせいたします。
-          </p>
-        </div>
-        
-        <div class="modal-footer">
-          <button class="btn btn-primary" id="modal-ok-btn" style="padding: 10px 24px;">閉じる</button>
-        </div>
-      </div>
-    </div>
-  `;
-
-  // Prevent scroll background
-  document.body.style.overflow = "hidden";
-  modalOverlay.classList.add("active");
-
-  const closeBtn = modalOverlay.querySelector("#modal-close-btn");
-  const okBtn = modalOverlay.querySelector("#modal-ok-btn");
-  const modalContainer = modalOverlay.querySelector(".modal-container");
-
-  const closeModal = () => {
-    modalOverlay.classList.remove("active");
-    document.body.style.overflow = "";
-    
-    // Restore focus
-    if (previouslyFocusedElement) {
-      previouslyFocusedElement.focus();
-    }
-  };
-
-  closeBtn.addEventListener("click", closeModal);
-  okBtn.addEventListener("click", closeModal);
-  
-  // Close when clicking overlay backdrop
-  modalOverlay.addEventListener("click", (e) => {
-    if (e.target === modalOverlay) {
-      closeModal();
-    }
-  });
-
-  // Focus trap for accessibility
-  const focusableElements = modalContainer.querySelectorAll('button, [tabindex="0"]');
-  const firstFocusable = focusableElements[0];
-  const lastFocusable = focusableElements[focusableElements.length - 1];
-
-  firstFocusable.focus();
-
-  modalContainer.addEventListener("keydown", (e) => {
-    if (e.key === "Tab") {
-      if (e.shiftKey) { // Shift + Tab
-        if (document.activeElement === firstFocusable) {
-          lastFocusable.focus();
-          e.preventDefault();
-        }
-      } else { // Tab
-        if (document.activeElement === lastFocusable) {
-          firstFocusable.focus();
-          e.preventDefault();
-        }
-      }
-    } else if (e.key === "Escape") {
-      closeModal();
-    }
-  });
-};
 
 // ==========================================================================
 // 10. Simple Scroll Reveal Animation
