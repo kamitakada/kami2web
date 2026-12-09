@@ -1146,28 +1146,10 @@ section {
 
 .safety-illustration {
   background-color: rgba(85, 130, 87, 0.05);
-  border: 2px dashed var(--color-primary-light);
+  border: 1px solid var(--color-border);
   border-radius: var(--hand-drawn-2);
   padding: 32px;
-  text-align: center;
   height: 100%;
-  min-height: 350px;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  align-items: center;
-  position: relative;
-  overflow: hidden;
-}
-
-.safety-badge-info {
-  background-color: var(--color-secondary);
-  color: #ffffff;
-  font-size: 0.8rem;
-  font-weight: 700;
-  padding: 4px 12px;
-  border-radius: var(--radius-full);
-  margin-bottom: 16px;
 }
 
 .safety-illustration h4 {
@@ -1180,55 +1162,15 @@ section {
 .safety-illustration p {
   font-size: 0.95rem;
   color: var(--color-text-muted);
-  max-width: 360px;
-  margin-bottom: 24px;
+  line-height: 1.7;
+  margin-bottom: 16px;
 }
 
-/* Equipment graphic representation */
-.equipment-showcase {
-  display: flex;
-  gap: 20px;
-  justify-content: center;
-  width: 100%;
-}
-
-.eq-item {
-  background-color: #ffffff;
-  border: 1px solid var(--color-border);
-  border-radius: var(--radius-md);
-  padding: 16px;
-  width: 130px;
-  box-shadow: var(--shadow-sm);
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 8px;
-  transition: transform var(--transition-fast);
-}
-
-.eq-item:hover {
-  transform: translateY(-4px);
-  border-color: var(--color-secondary);
-}
-
-.eq-icon {
-  font-size: 2rem;
-}
-
-.eq-name {
-  font-size: 0.8rem;
-  font-weight: 700;
+.equipment-list {
+  margin: 0 0 16px 1.2em;
+  font-size: 0.95rem;
   color: var(--color-text);
-  text-align: center;
-}
-
-.eq-status {
-  font-size: 0.7rem;
-  font-weight: 800;
-  color: #2e7d32;
-  background-color: #e8f5e9;
-  padding: 2px 8px;
-  border-radius: var(--radius-full);
+  line-height: 1.9;
 }
 
 /* ==========================================================================
