@@ -290,74 +290,20 @@ function initNextEventAnnounce() {
 // ==========================================================================
 function initEventCalendar() {
   const grid = document.getElementById("events-grid");
-  const filterWrap = document.getElementById("calendar-filters");
-  if (!grid || !filterWrap) return;
+  if (!grid) return;
 
-  // Render filters
-  const filters = [
-    { label: "全行事", filter: "all" },
-    { label: "春・夏行事 (5月〜9月)", filter: "spring-summer" },
-    { label: "秋・冬行事 (10月〜3月)", filter: "autumn-winter" },
-    { label: "防災・防犯・安全", filter: "safety" }
-  ];
+  renderEventCards();
 
-  let filterHtml = "";
-  filters.forEach((f, idx) => {
-    const active = idx === 0 ? "active" : "";
-    filterHtml += `
-      <button class="filter-btn ${active}" data-filter="${f.filter}">
-        ${f.label}
-      </button>
-    `;
-  });
-  filterWrap.innerHTML = filterHtml;
-
-  // Render event cards (all initially)
-  renderEventCards("all");
-
-  // Add filter event listeners
-  const filterBtns = filterWrap.querySelectorAll(".filter-btn");
-  filterBtns.forEach(btn => {
-    btn.addEventListener("click", () => {
-      filterBtns.forEach(b => b.classList.remove("active"));
-      btn.classList.add("active");
-      
-      const filter = btn.getAttribute("data-filter");
-      renderEventCards(filter);
-    });
-  });
-
-  function renderEventCards(filterValue) {
+  function renderEventCards() {
     grid.innerHTML = "";
-    
-    // Filter data
-    const filtered = EVENTS_DATA.filter(event => {
-      if (filterValue === "all") return true;
-      if (filterValue === "spring-summer" || filterValue === "autumn-winter") {
-        return event.season === filterValue;
-      }
-      if (filterValue === "safety") {
-        return event.category === "safety";
-      }
-      return true;
-    });
 
-    if (filtered.length === 0) {
-      grid.innerHTML = `
-        <div style="grid-column: 1 / -1; text-align: center; padding: 40px; color: var(--color-text-muted);">
-          該当するイベントがありません。
-        </div>
-      `;
-      return;
-    }
-
-    filtered.forEach(event => {
+    EVENTS_DATA.forEach(event => {
       const card = document.createElement("div");
       card.className = `event-card cat-${event.category}`;
       card.setAttribute("tabindex", "0");
       card.setAttribute("role", "button");
       card.setAttribute("aria-label", `${event.title} - ${event.dateText}`);
-      
+
       card.innerHTML = `
         <div class="event-card-body">
           <div class="event-date-badge">
