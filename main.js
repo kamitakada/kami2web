@@ -128,7 +128,6 @@ document.addEventListener("DOMContentLoaded", () => {
   initAccessibilityMode();
   initNextEventAnnounce();
   initEventCalendar();
-  initContactForm();
   initScrollAnimations();
 });
 
@@ -462,101 +461,6 @@ window.openEventModal = function(eventId) {
     }
   });
 };
-
-// ==========================================================================
-// 9. Contact Form Simulation & Toast Notification & Email Client Trigger
-// ==========================================================================
-function initContactForm() {
-  const form = document.getElementById("contact-form");
-  if (!form) return;
-
-  form.addEventListener("submit", (e) => {
-    e.preventDefault();
-
-    const name = document.getElementById("form-name").value.trim();
-    const type = document.getElementById("form-type").value;
-    const email = document.getElementById("form-email").value.trim();
-    const message = document.getElementById("form-message").value.trim();
-
-    let hasError = false;
-    let firstErrorField = null;
-
-    // Clear previous errors
-    document.querySelectorAll(".error-message").forEach(el => el.textContent = "");
-    document.querySelectorAll(".form-input").forEach(el => el.classList.remove("error"));
-
-    const validateField = (id, value, errorId, errorMsg) => {
-      if (!value) {
-        document.getElementById(errorId).textContent = errorMsg;
-        const field = document.getElementById(id);
-        field.classList.add("error");
-        if (!hasError) firstErrorField = field;
-        hasError = true;
-      }
-    };
-
-    validateField("form-name", name, "error-name", "お名前を入力してください。");
-    validateField("form-email", email, "error-email", "メールアドレスを入力してください。");
-    validateField("form-message", message, "error-message-text", "メッセージ内容を入力してください。");
-
-    if (hasError) {
-      if (firstErrorField) firstErrorField.focus();
-      return;
-    }
-
-    // Show loading spinner
-    const submitBtn = form.querySelector(".form-submit-btn");
-    const originalText = submitBtn.innerHTML;
-    submitBtn.disabled = true;
-    submitBtn.innerHTML = `<span>⏳ 送信中…</span>`;
-
-    // Simulate server request
-    setTimeout(() => {
-      // Clear form
-      form.reset();
-      
-      // Reset button
-      submitBtn.disabled = false;
-      submitBtn.innerHTML = originalText;
-
-      // Show success toast
-      showToast("お問い合わせを受け付けました。折り返しご連絡いたします！");
-
-      // Optional trigger for user's mail client (opens Gmail compose helper with preset content)
-      const mailtoUrl = `mailto:kmtkd2@gmail.com?subject=${encodeURIComponent(`【町会Web問合せ】${type}について - ${name}様`)}&body=${encodeURIComponent(`お名前: ${name}様\n返信用メール: ${email}\n\nお問い合わせ内容:\n${message}`)}`;
-      
-      // Open the mail client after a small delay so they see the simulator result
-      setTimeout(() => {
-        if (confirm("お使いのメールアプリ（Gmail等）を起動して、確定原稿宛てに実際にメールを送信しますか？")) {
-          window.location.href = mailtoUrl;
-        }
-      }, 1000);
-
-    }, 1200);
-  });
-}
-
-function showToast(message) {
-  let toast = document.getElementById("toast-notification");
-  if (!toast) {
-    toast = document.createElement("div");
-    toast.id = "toast-notification";
-    toast.className = "toast";
-    toast.setAttribute("aria-live", "polite");
-    toast.setAttribute("role", "status");
-    document.body.appendChild(toast);
-  }
-
-  toast.innerHTML = `
-    <span class="toast-text">${message}</span>
-  `;
-
-  toast.classList.add("active");
-
-  setTimeout(() => {
-    toast.classList.remove("active");
-  }, 4000);
-}
 
 // ==========================================================================
 // 10. Simple Scroll Reveal Animation
