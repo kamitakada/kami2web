@@ -331,22 +331,19 @@ section {
   align-items: center;
 }
 
-.hero-badge-motto {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  background-color: rgba(220, 168, 33, 0.15);
-  color: var(--color-accent-dark);
-  font-weight: 800;
-  font-size: 0.9rem;
-  padding: 6px 16px;
-  border-radius: var(--radius-full);
-  margin-bottom: 24px;
-  letter-spacing: 0.1em;
+.motto-phrase {
+  white-space: nowrap;
 }
 
-.hero-motto-decor {
-  font-size: 1.1rem;
+.hero-motto {
+  display: inline-block;
+  color: var(--color-primary-dark);
+  font-weight: 700;
+  font-size: 1.05rem;
+  letter-spacing: 0.05em;
+  padding-bottom: 6px;
+  border-bottom: 2px solid var(--color-accent);
+  margin-bottom: 24px;
 }
 
 .hero-title {
