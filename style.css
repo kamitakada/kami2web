@@ -452,8 +452,6 @@ section {
   width: 100%;
   max-width: 440px;
   transition: transform var(--transition-normal);
-  grid-column: 2;
-  grid-row: 2;
   margin-top: 0;
   transform: rotate(-1deg);
 }
@@ -681,16 +679,6 @@ section {
   display: flex;
   flex-direction: column;
   gap: 32px;
-}
-
-#about .about-grid {
-  grid-template-columns: 1fr;
-}
-
-#about .about-content-left {
-  max-width: 760px;
-  margin: 0 auto;
-  width: 100%;
 }
 
 .about-history-link {
