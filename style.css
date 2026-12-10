@@ -545,37 +545,38 @@ section {
   border-radius: 30px;
   font-weight: 700;
   font-size: 0.85rem;
-  color: #ffffff;
+  color: var(--color-text);
+  background-color: #ffffff;
   text-decoration: none;
   transition: transform var(--transition-fast), opacity var(--transition-fast), background-color var(--transition-fast), border-color var(--transition-fast), color var(--transition-fast), box-shadow var(--transition-fast);
-  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
-  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+  border: 1.5px solid var(--color-border);
 }
 
-.banner-sns-btn svg {
+.banner-sns-btn .sns-logo {
   flex-shrink: 0;
+  display: block;
 }
 
 .banner-sns-btn.line {
-  background-color: #06C755;
+  background-color: #ffffff;
 }
 
 .banner-sns-btn.instagram {
-  background-color: #E1306C;
+  background-color: #ffffff;
 }
 
 .banner-sns-btn.facebook {
-  background-color: #1877F2;
+  background-color: #ffffff;
 }
 
 .banner-sns-btn.x-twitter {
-  background-color: #000000;
+  background-color: #ffffff;
 }
 
 .banner-sns-btn:hover {
   transform: translateY(-2px);
-  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.3);
-  filter: brightness(1.1);
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.15);
 }
 
 /* Interactive Announcement Board (Next Event) */
@@ -1666,8 +1667,8 @@ textarea.form-input {
   width: 36px;
   height: 36px;
   border-radius: 50%;
-  background-color: rgba(255, 255, 255, 0.1);
-  color: #ffffff;
+  background-color: #ffffff;
+  color: var(--color-text);
   transition: background-color 0.3s ease, transform 0.2s ease, color 0.3s ease;
 }
 
@@ -1678,19 +1679,19 @@ textarea.form-input {
 
 /* Brand Colors on Hover */
 .social-icon.line:hover {
-  background-color: #06C755;
+  background-color: #ffffff;
 }
 
 .social-icon.instagram:hover {
-  background: radial-gradient(circle at 30% 107%, #fdf497 0%, #fdf497 5%, #fd5949 45%, #d6249f 60%, #285AEB 90%);
+  background-color: #ffffff;
 }
 
 .social-icon.facebook:hover {
-  background-color: #1877F2;
+  background-color: #ffffff;
 }
 
 .social-icon.x-twitter:hover {
-  background-color: #000000;
+  background-color: #ffffff;
 }
 
 /* Join Social Card */
