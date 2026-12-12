@@ -75,6 +75,10 @@ const EVENTS_DATA = [
     category: "festival",
     categoryLabel: "お祭り・地域",
     season: "autumn-winter",
+    image: "./chiku_matsuri.webp",
+    imageAlt: "上高田二丁目公園での上高田地区まつり",
+    imageWidth: 768,
+    imageHeight: 1024,
     desc: "地域が一体となって盛り上がる、秋の大きなお祭りです。模擬店や催し物が目白押しです。"
   },
   {
