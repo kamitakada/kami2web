@@ -41,6 +41,8 @@ const EVENTS_DATA = [
     category: "festival",
     categoryLabel: "お祭り・伝統",
     season: "spring-summer",
+    image: "./mikoshi.webp",
+    imageAlt: "二丁目祭りの神輿渡御",
     desc: "30m以上の行列になる「子ども神輿・山車」が町内を巡行します。クライマックスは上高田五町会の神輿が合流する華やかな「宵宮巡行」です。伝統と活気が溢れる二丁目最大のイベントです。"
   },
   {
@@ -246,7 +248,12 @@ function initEventCalendar() {
       const card = document.createElement("div");
       card.className = `event-card cat-${event.category}`;
 
+      const imageHtml = event.image
+        ? `<img class="event-card-img" src="${event.image}" alt="${event.imageAlt || event.title}" width="1000" height="897" loading="lazy">`
+        : "";
+
       card.innerHTML = `
+        ${imageHtml}
         <div class="event-card-body">
           <div class="event-date-badge">
             <span>${event.dateText}</span>
