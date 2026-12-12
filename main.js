@@ -71,7 +71,7 @@ const EVENTS_DATA = [
     month: 10,
     day: 24,
     title: "上高田地区まつり",
-    location: "上高田地区全体",
+    location: "上高田二丁目公園",
     category: "festival",
     categoryLabel: "お祭り・地域",
     season: "autumn-winter",
