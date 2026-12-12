@@ -217,6 +217,7 @@ section {
   display: flex;
   align-items: center;
   gap: 12px;
+  flex-shrink: 0;
 }
 
 .logo-icon {
@@ -231,6 +232,7 @@ section {
 }
 
 .logo-title {
+  white-space: nowrap;
   font-size: 1.25rem;
   font-weight: 800;
   color: #ffffff;
@@ -238,6 +240,7 @@ section {
 }
 
 .logo-sub {
+  white-space: nowrap;
   font-size: 0.7rem;
   color: rgba(255, 255, 255, 0.75);
   letter-spacing: 0.05em;
@@ -251,6 +254,7 @@ section {
 }
 
 .nav-link {
+  white-space: nowrap;
   color: rgba(255, 255, 255, 0.9);
   font-weight: 700;
   font-size: 0.95rem;
@@ -271,6 +275,7 @@ section {
 
 /* Accessibility Control inside Header */
 .accessibility-control {
+  flex-shrink: 0;
   display: flex;
   align-items: center;
   gap: 6px;
@@ -280,6 +285,7 @@ section {
 }
 
 .btn-size-toggle {
+  white-space: nowrap;
   display: flex;
   align-items: center;
   gap: 4px;
@@ -302,6 +308,48 @@ section {
 
 .btn-size-toggle .size-icon {
   font-size: 0.9rem;
+}
+
+/* Keep header on one line in large-text mode / narrower PC widths */
+html.text-large .nav-link {
+  padding: 8px 10px;
+  font-size: 0.9rem;
+}
+
+html.text-large .nav-menu {
+  gap: 2px;
+}
+
+@media (max-width: 1100px) {
+  .nav-link,
+  html.text-large .nav-link {
+    padding: 8px 7px;
+    font-size: 0.85rem;
+  }
+  .nav-menu {
+    gap: 0;
+  }
+  .logo-title {
+    font-size: 1.05rem;
+  }
+  .accessibility-control {
+    padding-left: 10px;
+    margin-left: 4px;
+  }
+  .btn-size-toggle {
+    padding: 6px 9px;
+    font-size: 0.7rem;
+  }
+  .header-container {
+    padding: 0 16px;
+  }
+  .logo-icon {
+    width: 32px;
+    height: 32px;
+  }
+  .logo-link {
+    gap: 8px;
+  }
 }
 
 /* Mobile Menu Toggle */
