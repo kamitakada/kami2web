@@ -29,6 +29,10 @@ const EVENTS_DATA = [
     category: "sports",
     categoryLabel: "健康・子供",
     season: "spring-summer",
+    image: "./radio_taiso.webp",
+    imageAlt: "上高田二丁目公園でのなつやすみラジオ体操",
+    imageWidth: 1024,
+    imageHeight: 771,
     desc: "子どもたちの夏の定番。元気に朝をスタートするコミュニティ行事です。保護者の皆様やシニア世代も大歓迎です。"
   },
   {
@@ -249,7 +253,7 @@ function initEventCalendar() {
       card.className = `event-card cat-${event.category}`;
 
       const imageHtml = event.image
-        ? `<img class="event-card-img" src="${event.image}" alt="${event.imageAlt || event.title}" width="1000" height="897" loading="lazy">`
+        ? `<img class="event-card-img" src="${event.image}" alt="${event.imageAlt || event.title}" width="${event.imageWidth || 1000}" height="${event.imageHeight || 897}" loading="lazy">`
         : "";
 
       card.innerHTML = `
