@@ -99,6 +99,10 @@ const EVENTS_DATA = [
     category: "safety",
     categoryLabel: "防犯・夜警",
     season: "autumn-winter",
+    image: "./patrol.webp",
+    imageAlt: "上高田二丁目での歳末特別警戒パトロール",
+    imageWidth: 768,
+    imageHeight: 1024,
     desc: "年末の地域の安全を守るため、夜警（夜回り活動）を実施し、「火の用心」の声とともに新しい年を迎える準備をします。"
   },
   {
