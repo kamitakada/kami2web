@@ -37,7 +37,7 @@ const EVENTS_DATA = [
     month: 9,
     day: 12,
     title: "二丁目祭り",
-    location: "上高田 氷川神社周辺",
+    location: "二丁目町内（宮入は上高田氷川神社）",
     category: "festival",
     categoryLabel: "お祭り・伝統",
     season: "spring-summer",
