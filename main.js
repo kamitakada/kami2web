@@ -111,6 +111,10 @@ const EVENTS_DATA = [
     category: "safety",
     categoryLabel: "防災・安全",
     season: "autumn-winter",
+    image: "./bosai_festa.webp",
+    imageAlt: "上高田二丁目公園での防災フェスタ初期消火訓練",
+    imageWidth: 930,
+    imageHeight: 771,
     desc: "身近な公園で、いざという時の備えや行動を体験しながら楽しく学べる防災イベントです。初期消火訓練や煙体験ハウスなどがあります。"
   },
   {
