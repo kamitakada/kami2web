@@ -17,6 +17,10 @@ const EVENTS_DATA = [
     category: "meeting",
     categoryLabel: "総会",
     season: "spring-summer",
+    image: "./soukai.webp",
+    imageAlt: "上高田二丁目町会の定期総会",
+    imageWidth: 1024,
+    imageHeight: 768,
     desc: "新年度のスタートとなる定期総会を行います。"
   },
   {
