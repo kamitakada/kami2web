@@ -91,6 +91,10 @@ const EVENTS_DATA = [
     category: "festival",
     categoryLabel: "お祭り・伝統",
     season: "autumn-winter",
+    image: "./mochitsuki.webp",
+    imageAlt: "健幸プラザ横でのもちつき大会",
+    imageWidth: 1024,
+    imageHeight: 771,
     desc: "4つの臼で100kgのもち米をつき、餡子ときな粉のからみ餅（約700パック）を町会員の皆様に配布する大好評の伝統行事です。"
   },
   {
